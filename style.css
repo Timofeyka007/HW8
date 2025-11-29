@@ -1,0 +1,72 @@
+h3:first-child{
+    color: pink;
+}
+#greycol{
+    color: grey;
+}
+p:only-child{
+    color: red;
+}
+p:nth-last-of-type(2){
+    color: green;
+
+}
+.yellow{
+    color: yellow;
+}
+table {
+  text-align: center;
+  font-size: 14px;
+}
+ th, td {
+  border: 1px solid #000;
+}
+thead th {
+  background-color: #f2f2f2;
+}
+.dis {
+  background-color: #d9e2f3;
+}
+.och {
+  background-color: #d9ead3;
+}
+
+td:hover {
+    background: pink;
+}
+
+tr:hover {
+    background: #d0f0ff;
+}
+
+td:active {
+    background: yellow;
+}
+
+td:focus {
+    outline: 2px solid red;
+}
+
+tr:target {
+    background: lightgreen;
+}
+
+tr:first-child {
+    font-weight: bold;
+}
+
+tr:last-child {
+    color: green;
+}
+
+tr:nth-child(even) {
+    background: #f7f7f7;
+}
+
+tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+td:nth-child(1) {
+    color: blue;
+}
